@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./docs/media/trigger.webp" width="100%" alt="A probe touches a test point as multiple oscilloscope captures align at the trigger edge.">
+</p>
+
 # Keysight Automation Studio
 
 Keysight Automation Studio is a Windows desktop client for Keysight oscilloscope workflows. It combines instrument connection, waveform capture, axis presets, reusable script packages, and batch processing in one Qt-based application.
