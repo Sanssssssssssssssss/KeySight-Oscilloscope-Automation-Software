@@ -1,41 +1,39 @@
 <p align="center">
+  <img src="./docs/media/wordmark.svg" width="334" alt="">
+</p>
+
+<h1 align="center">Keysight Automation Studio</h1>
+
+<p align="center">
   <img src="./docs/media/trigger.webp" width="100%" alt="A probe touches a test point as multiple oscilloscope captures align at the trigger edge.">
 </p>
 
-# Keysight Automation Studio
+<p align="center">
+  <strong>Set up the measurement once. Run it again at the bench.</strong><br>
+  Build a capture sequence offline in the Windows Qt app, then connect a Keysight oscilloscope over VISA.
+</p>
 
-Keysight Automation Studio is a Windows desktop client for Keysight oscilloscope workflows. It combines instrument connection, waveform capture, axis presets, reusable script packages, and batch processing in one Qt-based application.
-
-## Why This Project Exists
-
-Most oscilloscope automation setups end up split across ad hoc scripts, exported CSV files, and fragile bench notes. This project turns that into a repeatable workflow:
-
-- connect to a Keysight scope through VISA
-- configure bench defaults once
-- capture and export waveform data with measurement results
-- save axis and waveform presets
-- build reusable automation sequences
-- run or batch-process those sequences from a single desktop UI
-
-The current default application entrypoint is the Qt client in `main.py`. The legacy Tk client is still available in `main_tk.py`.
+<p align="center">
+  <a href="#quick-start"><strong>Start on Windows</strong></a> &nbsp;·&nbsp; <a href="#product-tour">Product tour</a> &nbsp;·&nbsp; <a href="#configuration">Presets</a>
+</p>
 
 ## Product Tour
 
-### Home
+<p align="center">
+  <a href="docs/images/ui-home.png"><img src="docs/images/ui-home.png" width="386" alt="Home shows the instrument target and workspace."></a>
+  <a href="docs/images/ui-capture.png"><img src="docs/images/ui-capture.png" width="386" alt="Waveform Capture shows the channels and measurements."></a>
+</p>
 
-![Home](docs/images/ui-home.png)
+Choose a workspace in **Home** and select the channels in **Capture**. Both screenshots show the scope disconnected. Live capture becomes available after you connect.
 
-### Waveform Capture
+<p align="center">
+  <a href="docs/images/ui-script-editor.png"><img src="docs/images/ui-script-editor.png" width="386" alt="Script Editor with a Start, Wave Cap and End sequence."></a>
+  <a href="docs/images/ui-runner.png"><img src="docs/images/ui-runner.png" width="386" alt="Script Runner ready to open a saved package."></a>
+</p>
 
-![Waveform Capture](docs/images/ui-capture.png)
+The editor shows a three-step sequence, **Start → Wave Cap → End**. Save the package with its presets and open the folder in **Runner**.
 
-### Script Editor
-
-![Script Editor](docs/images/ui-script-editor.png)
-
-### Script Runner
-
-![Script Runner](docs/images/ui-runner.png)
+Use `main.py` for the Qt client. The legacy Tk client remains available in `main_tk.py`.
 
 ## Workflow
 
